@@ -1,0 +1,70 @@
+# ===============================
+
+# General
+
+# ===============================
+
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+
+# ===============================
+
+# IDE Files
+
+# ===============================
+
+.vscode/
+.idea/
+*.iml
+
+# ===============================
+
+# Environment Files
+
+# ===============================
+
+.env
+.env.local
+.env.*
+
+# ===============================
+
+# Frontend (React + Vite)
+
+# ===============================
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+
+# npm logs
+
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ===============================
+
+# Backend (Spring Boot)
+
+# ===============================
+
+backend/target/
+backend/*.log
+
+# Ignore real application config
+
+backend/src/main/resources/application.properties
+
+# ===============================
+
+# OS files
+
+# ===============================
+
+.DS_Store
+Thumbs.db
